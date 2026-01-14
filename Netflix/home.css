@@ -1,0 +1,156 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: #000;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.home {
+    position: relative;
+    height: 100vh;
+    background: url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f562aaf4-5dbb-4603-a32b-6ef6c2230136/dh0w8qv-9d8ee6b2-b41a-4681-ab9b-8a227560dc75.jpg/v1/fill/w_1192,h_670,q_70,strp/the_netflix_login_background__canada__2024___by_logofeveryt_dh0w8qv-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii9mL2Y1NjJhYWY0LTVkYmItNDYwMy1hMzJiLTZlZjZjMjIzMDEzNi9kaDB3OHF2LTlkOGVlNmIyLWI0MWEtNDY4MS1hYjliLThhMjI3NTYwZGM3NS5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.FScrpAAFnKqBVKwe2syeiOww6mfH6avq-DRHZ_uFVNw") center/cover no-repeat;
+}
+
+.heading {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.head {
+    position: relative;
+    z-index: 2;
+    padding: 20px 50px;
+}
+
+.logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 42px;
+    color: #e50914;
+    letter-spacing: 3px;
+}
+
+.content {
+    position: relative;
+    z-index: 2;
+    height: calc(100vh - 100px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.title {
+    font-size: 3.2rem;
+    font-weight: 900;
+}
+
+.content p {
+    font-size: 1.3rem;
+    margin: 15px 0;
+}
+
+.email-box {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.email-box input {
+    width: 320px;
+    height: 56px;
+    padding: 0 15px;
+    font-size: 16px;
+    border-radius: 4px;
+    border: none;
+    outline: none;
+}
+
+.email-box button {
+    height: 55px;
+    padding: 0 24px;
+    font-size: 18px;
+    font-weight: bold;
+    background: #ff000d;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.email-box button:hover {
+    background: #55181b;
+}
+
+.trending-section {
+    background: #000;
+    padding: 40px 50px;
+    color: #fff;
+}
+
+.trending-section h2 {
+    margin-bottom: 20px;
+}
+
+
+.trending-row {
+    display: flex;
+    gap: 40px;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.trending-row::-webkit-scrollbar {
+    display: none;
+}
+
+.trend-item {
+    position: relative;
+    min-width: 200px;
+}
+
+.trend-item img {
+    width: 160px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-left: 55px;   
+    position: relative;
+    z-index: 1;           
+    transition: transform 0.3s ease;
+}
+
+.trend-item img:hover {
+    transform: scale(1.08);
+}
+
+.rank {
+    position: absolute;
+    left: 0;
+    bottom: -15px;
+    font-size: 160px;
+    font-weight: 900;
+    color: black;
+    -webkit-text-stroke: 4px rgb(150, 136, 136);
+    z-index: 2;      
+    line-height: 1;
+    pointer-events: none;
+}
+
+.movie-poster {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
